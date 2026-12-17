@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Callout84/Callout84/9d95d6a5c4aa0765a30d25bb7f6734fa38b6dd40/animado/terminal.svg" alt="Hewerson Francelino • Análise de Dados e BI | Campinas, SP" width="100%">
+<img src="animado/cabecalho-dados.svg" alt="Hewerson Francelino • Análise de Dados e BI | Campinas, SP" width="100%">
 
 <p align="center"><a href="https://www.linkedin.com/in/hewerson-francelino-a86319183/"><img src="https://raw.githubusercontent.com/Callout84/Callout84/9d95d6a5c4aa0765a30d25bb7f6734fa38b6dd40/animado/link0.svg" width="21%" alt="LinkedIn"></a> <a href="https://callout84.github.io/Palmeiras-Football-Intelligence/"><img src="https://raw.githubusercontent.com/Callout84/Callout84/9d95d6a5c4aa0765a30d25bb7f6734fa38b6dd40/animado/link1.svg" width="35%" alt="Painel do Palmeiras"></a> <a href="https://github.com/Callout84?tab=repositories"><img src="https://raw.githubusercontent.com/Callout84/Callout84/9d95d6a5c4aa0765a30d25bb7f6734fa38b6dd40/animado/link2.svg" width="25%" alt="Repositórios"></a></p>
 
