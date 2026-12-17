@@ -1,43 +1,27 @@
-<img src="perfil/capa.svg" width="100%" alt="Hewerson Francelino • Portfólio de Análise de Dados e Business Intelligence">
+<img src="animado/terminal.svg" alt="Hewerson Francelino • Análise de Dados e BI | Campinas, SP" width="100%">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/hewerson-francelino-a86319183/"><b>LinkedIn</b></a>　 ·　 <a href="https://callout84.github.io/Palmeiras-Football-Intelligence/"><b>Painel do Palmeiras</b></a>　 ·　 <a href="https://github.com/Callout84?tab=repositories"><b>Todos os projetos</b></a>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/hewerson-francelino-a86319183/"><b>LinkedIn</b></a>　 ·　 <a href="https://callout84.github.io/Palmeiras-Football-Intelligence/"><b>Painel do Palmeiras</b></a>　 ·　 <a href="https://github.com/Callout84?tab=repositories"><b>Repositórios</b></a></p>
 
-## 01　Sobre mim
+<img src="animado/s0.svg" alt="Sobre mim" width="100%">
 
-Na portaria, aprendi a observar o que foge da rotina e a registrar ocorrências com precisão. Hoje, em transição para a área de dados, levo esse hábito para os meus projetos. Quando um número chama a atenção, minha primeira pergunta é **o que mudou de um período para o outro?**
+<img src="animado/sobre.svg" alt="Comecei a estudar Ciência de Dados na Alura. Busco minha primeira oportunidade em Análise de Dados ou BI. Uso IA como apoio nos estudos, no código e na documentação." width="100%">
 
-Comecei a estudar Ciência de Dados na Alura. Neste espaço, compartilho meus primeiros projetos com SQL, Python e Power BI. Uso inteligência artificial como apoio para estudar, revisar código e organizar a documentação.
+<img src="animado/s1.svg" alt="Projetos selecionados" width="100%">
 
-## 02　Projeto em destaque
+<p align="center"><a href="https://github.com/Callout84/Palmeiras-Football-Intelligence"><img src="animado/p0.svg" alt="Palmeiras FUTEBOL Como o time fez 13 pontos a menos no returno com só um gol a menos? Python · Dashboard" width="49%"></a> <a href="https://github.com/Callout84/ANAC-Flight-Intelligence"><img src="animado/p1.svg" alt="ANAC Flight Intelligence AVIAÇÃO Quem ganhou mercado de 2019 a 2026 comparando só os cinco primeiros meses? Python · Plotly" width="49%"></a></p>
 
-[![Palmeiras Football Intelligence • Abrir painel interativo do Brasileirão](perfil/palmeiras.svg)](https://callout84.github.io/Palmeiras-Football-Intelligence/)
+<p align="center"><a href="https://github.com/Callout84/sql-ecommerce-analysis"><img src="animado/p2.svg" alt="E-commerce VAREJO Quais estados concentram a maior parcela da receita da loja? SQL · SQLite" width="49%"></a> <a href="https://github.com/Callout84/global-superstore-powerbi-dashboard"><img src="animado/p3.svg" alt="Global Superstore VENDAS Como acompanhar as vendas em um painel interativo? Power BI" width="49%"></a></p>
 
-**Como o Palmeiras marcou só um gol a menos no segundo turno e fez 13 pontos a menos?**
+<p align="center"><a href="https://github.com/Callout84/agroclima-intelligence"><img src="animado/p4.svg" alt="Agroclima AGRICULTURA Como variam os indicadores agrícolas e climáticos entre 2023 e 2026? Python · Plotly" width="49%"></a> <a href="https://github.com/Callout84/bank-customer-analytics-dashboard"><img src="animado/p5.svg" alt="Clientes bancários BANCOS Como explorar o perfil dos clientes que deixaram o banco? HTML · Chart.js" width="49%"></a></p>
 
-Para investigar essa diferença, comparei os placares dos dois turnos e dei atenção aos jogos decididos por um gol. Uma vitória por goleada e uma vitória apertada valem os mesmos três pontos. É por isso que a distribuição dos gols entre as partidas importa.
+<img src="animado/s2.svg" alt="Ferramentas" width="100%">
 
-[Explorar o painel](https://callout84.github.io/Palmeiras-Football-Intelligence/) · [Ver código, fontes e método](https://github.com/Callout84/Palmeiras-Football-Intelligence)
+<img src="animado/stack.svg" alt="Python, pandas, SQL, SQLite, Power BI, Plotly, Chart.js, Google Colab, GitHub e GitHub Pages" width="100%">
 
-## 03　Outras perguntas que explorei
+<img src="animado/s3.svg" alt="Atividade no GitHub" width="100%">
 
-| Projeto | Pergunta | Ferramentas |
-| :--- | :--- | :--- |
-| [Aviação brasileira](https://github.com/Callout84/ANAC-Flight-Intelligence) | Quais companhias ganharam participação de mercado ao comparar janeiro a maio de 2019 com os mesmos meses de 2026? | Python · Plotly |
-| [E-commerce](https://github.com/Callout84/sql-ecommerce-analysis) | Quais estados concentram a maior parcela da receita da loja? | SQL · SQLite |
-| [Global Superstore](https://github.com/Callout84/global-superstore-powerbi-dashboard) | Como acompanhar os indicadores de vendas em um painel interativo? | Power BI |
+<img src="animado/atividade.svg" alt="Atividade registrada em 17/12/2026 • 163 contribuições nos últimos 12 meses, 22 dias ativos em 2026 e 20 repositórios públicos" width="100%">
 
-## 04　Ferramentas que já usei
+<img src="animado/s4.svg" alt="Contato" width="100%">
 
-**Consulta e análise**　 `SQL` `SQLite` `Python` `pandas`
-
-**Visualização**　 `Power BI` `Plotly` `Chart.js`
-
-**Desenvolvimento e publicação**　 `Google Colab` `GitHub` `GitHub Pages`
-
-## 05　Contato
-
-Busco minha primeira oportunidade como **Analista de Dados Júnior** ou **Analista de BI Júnior**. Também estou aberto a projetos freelance.
-
-[Vamos conversar pelo LinkedIn](https://www.linkedin.com/in/hewerson-francelino-a86319183/) · Campinas, SP · Remoto ou híbrido
+<a href="https://www.linkedin.com/in/hewerson-francelino-a86319183/"><img src="animado/contato.svg" alt="Vamos conversar pelo LinkedIn? Aberto a vagas júnior e projetos freelance." width="100%"></a>
